@@ -1,0 +1,16 @@
+{
+  "name": "chemcalc-india",
+  "version": "0.1.0",
+  "description": "Open-source quantity calculator for waterproofing, coatings and primers (sq ft / sq m, coats, wastage, packs, cost).",
+  "main": "chemcalc.js",
+  "scripts": {
+    "test": "node --test test/chemcalc.test.js"
+  },
+  "keywords": ["waterproofing", "coating", "construction", "calculator", "india", "estimate"],
+  "author": "Himanshu Chaudhary",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/himanshubt44-beep/chemcalc-india.git"
+  }
+}
